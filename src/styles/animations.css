@@ -1,0 +1,37 @@
+/* Animazione di ingresso */
+@keyframes enter-flow {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* IMMAGINE: INGRESSO DA DESTRA */
+@keyframes entraDaDestra {
+    from {
+        opacity: 0;
+        transform: translateX(80px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* TESTO: INGRESSO DA SINISTRA */
+@keyframes entraDaSinistra {
+    from {
+        opacity: 0;
+        transform: translateX(-80px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}

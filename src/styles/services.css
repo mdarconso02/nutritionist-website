@@ -1,0 +1,63 @@
+#services {
+    min-height: 60vh;
+    padding: 30px 30px 40px;
+    scroll-margin-top: 80px;
+}
+
+
+.section-services h2,
+.section-services p{
+    text-align: center;
+}
+
+/* Allinea le tre card in riga e distribuisce lo spazio tra di loro. */
+.container-card {
+    display: flex;
+    align-items: stretch;
+    width: calc(100% + 60px);
+    /*nasconde le card che escono dai bordi*/
+    overflow: hidden;
+    margin: 40px -30px 0;
+    /*rende il cursore, una mano*/ 
+    cursor: grab;
+    /*nel touchscreen permette di scorrere normalmente la pagina in verticale*/
+    touch-action: pan-y;
+    /*impedisce di evidenziare con il mouse il testo nel carosello, ma di trascinarlo*/
+    user-select: none;
+}
+/*quando il JS aggiunge la classe dragging al contenitore
+    cambia l'aspetto del cursore mostrando la manina*/
+.container-card.dragging {
+    cursor: grabbing;
+}
+/*contenitore interno delle card che le dispone una accanto all'altra */
+.service-card-track {
+    display: flex;
+    flex: 0 0 auto;
+    gap: 20px;
+    width: max-content;
+    /*egnala al browser che il track potrebbe essere spostato tramite transform, facilitando alcune ottimizzazioni*/
+    will-change: transform;
+}
+
+/* Crea un riquadro uniforme con titolo e testo centrati. */
+.card-service {
+
+    flex: 0 0 calc((min(100vw - 60px, 1100px) - 40px) / 3);
+    padding: 35px 25px;
+    border: 2px solid #E88A4F;
+    border-radius: 20px;
+    text-align: center;
+
+}
+
+.card-service h3 {
+    margin: 0 0 12px;
+    color: #E88A4F
+}
+
+.card-service p {
+    margin: 0;
+    line-height: 1.6;
+    color: #E88A4F;
+}

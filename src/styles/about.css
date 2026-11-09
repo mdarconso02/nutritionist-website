@@ -1,0 +1,84 @@
+
+#about {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    gap: clamp(30px, 6vw, 80px);
+    padding: 60px clamp(20px, 6vw, 90px);
+}
+
+.about-card{ 
+    flex: 1;
+    max-width: 550px;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+.about-carousel {
+    flex: 1;
+    min-width: 0;
+    max-width: 550px;
+}
+
+.about-carousel-viewport {
+    /*nasconde tutte le immagini che si trovano fuori dai confini della finestra
+    quindi permette di mostrarne una alla volta nel carosello*/
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+/*fila che contiene tutte le slide*/
+.about-carousel-track {
+    /*posiziona le immagini una di fianco all'altra*/
+    display: flex;
+    transition: transform 0.4s ease;
+}
+
+/*definisce la dimensione delle singole slide*/
+.about-slide {
+    /*l'immagine non si espande ne restringe, ed occupa il 100%*/
+    flex: 0 0 100%;
+    min-height: 360px;
+    border: 2px solid #E88A4F;
+    border-radius: 20px;
+    background-color: rgba(212, 175, 114, 0.08);
+}
+
+/*gestisce i pulasanti*/
+.about-carousel-controls {
+    /*dispone le due frecce orizzontalmente e le centra*/
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 18px;
+}
+
+.about-carousel-button {
+    width: 44px;
+    height: 44px;
+    border: 1px solid #E88A4F;
+    border-radius: 50%;
+    background: transparent;
+    color: #E88A4F;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+/*aspetto del pulsante disabilitato*/
+.about-carousel-button:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+.underlined-title{
+    border: 2px solid #E88A4F;
+    background-color: #E88A4F;
+    padding: 5px 10px;
+    border-radius: 8px;
+    display: inline-block;
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: inherit;
+}

@@ -1,0 +1,86 @@
+#contacts {
+    min-height: 50vh;
+    padding: 30px 30px 40px;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 20px;
+    width: auto;
+    margin: 0;
+}
+
+.contact-card {
+    flex: 1;
+    text-align: center;
+    min-width: 0;
+    padding: 25px ;
+}
+
+.contact-form {
+    flex: 1;
+    width: 100%;
+    border: 2px solid #E88A4F;
+    border-radius: 20px;
+    max-width: 500px;
+    padding: 20px;
+    margin: 0 clamp(10px, 4vw, 50px) 0 0;
+    
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+
+}
+
+.contact-form h3, label{
+    color: #E88A4F;
+}
+
+
+
+.contact-input input,
+.contact-input textarea {
+    width: 100%;
+    padding: 15px 20px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    background-color: rgba(44, 43, 43, 0.736);
+    color: rgba(128, 128, 128, 0.692);
+    font-size: 16px;
+    margin-bottom: 15px;
+    transition: border-color 0.3s ease;
+   
+}
+
+.contact-input input:focus,
+.contact-input textarea:focus {
+    border-color: #E88A4F;
+    outline: none;
+}
+
+.contact-button {
+
+    flex: auto;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 30px;
+    background-color: #E88A4F ;
+    color: black;
+    font-size: 16px;
+    margin-top: 20px; 
+
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+
+}
+
+.contact-button:hover{
+    transform: scale(1.05) translateY(-3px);
+    box-shadow: 0 6px 15px #e88a4fd2;
+    cursor: pointer;
+}
+
+.colour-word{
+    color:#E88A4F;
+    font-family: 'DM Serif Display';
+}

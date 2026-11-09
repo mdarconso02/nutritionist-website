@@ -1,0 +1,19 @@
+
+# Dipendenze npm
+node_modules/
+
+# File generati da Vite
+dist/
+.vite/
+
+# Variabili d'ambiente
+.env
+.env.*
+!.env.example
+
+# File di log
+*.log
+
+# File di sistema
+.DS_Store
+Thumbs.db

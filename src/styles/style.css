@@ -1,0 +1,66 @@
+/*
+  Imposta il font principale e assicura che il box-sizing applichi
+  correttamente padding e bordi a tutti gli elementi.
+*/
+* {
+    font-family: 'Sniglet';
+    box-sizing: border-box;
+}
+
+/*
+  Abilita lo scroll fluido tra le sezioni quando si cliccano i link di navigazione.
+*/
+html {
+    scroll-behavior: smooth;
+}
+
+/*
+  Reset del body: elimina margini di default, definisce il colore di sfondo
+  e il colore del testo principale della pagina.
+*/
+body {
+    margin: 0;
+    background-color: rgb(39, 38, 38);
+    color: #ede2df;
+}
+/*
+  Definisce lo stile del titolo principale della pagina.
+*/
+h1 {
+    font-family: 'DM Serif Display';
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+/*
+  Definisce lo stile dei titoli di sezione secondari.
+*/
+h2 {
+    font-family: 'DM Serif Display';
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-family: 'DM Serif Display';
+}
+
+.underlined-section{
+    border: 2px solid #E88A4F;
+    background-color: #E88A4F;
+    padding: 5px 10px;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+.hover-effect{
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.hover-effect:hover {
+    transform: rotate(-5deg);
+}
+
+
+

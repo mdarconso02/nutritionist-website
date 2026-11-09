@@ -1,0 +1,90 @@
+.nav-bar {
+
+    position:fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 80px;
+    z-index: 10;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    justify-content: space-between;
+    /*valore minimo, valore ideale, valore massimo*/
+    gap: clamp(15px, 5vw, 100px);
+    /*padding superiore e inferiore 20px, sx e dx definito con clamp, quindi si adatta*/
+    padding: 20px clamp(20px, 5vw, 80px);
+
+    transition: transform 0.4s ease, background-color 0.4s ease;
+}
+
+.nav-left {
+    /*allinea un singolo elemento lungo l'asse orizzontale all'interno della propria area*/
+    justify-self: end;
+}
+
+.nav-right {
+    justify-self: start;
+}
+
+/* Navbar nascosta quando scendi */
+.nav-bar.nav-hidden {
+    transform: translateY(-100%);
+}
+
+/* Navbar compatta quando risali */
+.nav-bar.nav-scroll-up {
+    background-color: #e88a4f7c;
+    backdrop-filter: blur(8px);
+}
+
+.nav-left,
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-left a,
+.nav-right a {
+    /*permette a un elemento di stare sulla stessa riga degli altri, ma di avere larghezza, altezza, padding e margini personalizzabili*/
+    display: inline-block;
+    padding: 8px 12px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 8px;
+    text-decoration: none;
+    font-family: 'Roboto';
+    color: #dce5e1;
+
+    transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.nav-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.nav-logo img {
+    width: 200px;
+    height: auto;
+}
+
+.nav-left a:hover, 
+.nav-right a:hover {
+
+    transform: translateY(-3px);
+    background-color: #E88A4F;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.9);
+}
+
+.nav-logo, .nav-left, .nav-right {
+    animation: enter-flow 3s ease-out both;
+}
+
+
+

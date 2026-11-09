@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Agbalumo&family=League+Spartan:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sniglet:wght@400;800&display=swap"
+        rel="stylesheet">
+
+    <title> Nutrizionista Palmisano </title>
+    <!--importazione del file CSS per lo stile della pagina-->
+    <link rel="stylesheet" href="/src/styles/style.css">
+    <link rel="stylesheet" href="/src/styles/navbar.css">
+    <link rel="stylesheet" href="/src/styles/home.css">
+<link rel="stylesheet" href="/src/styles/about.css">
+<link rel="stylesheet" href="/src/styles/services.css">
+<link rel="stylesheet" href="/src/styles/blog.css">
+<link rel="stylesheet" href="/src/styles/contacts.css">
+<link rel="stylesheet" href="/src/styles/responsive.css">
+
+    <script src="/script.js"></script>
+    </body>
+
+</head>
+
+<body>
+    <header>
+        <!--Creazione della barra di navigazione con link alle sezioni della pagina-->
+        <nav class="nav-bar">
+            <div class="nav-left">
+                </a>
+                <a href="#about" id="about-link"> CHI SONO </a>
+                <a href="#services" id="services-link"> SERVIZI </a>
+            </div>
+            <div class="nav-logo">
+                <a href=#home class="logo-link">
+                    <img src="/src/assets/logo.png" alt="Logo">
+                </a>
+            </div>
+
+            <div class="nav-right">
+                <a href="#blog" id="blog-link"> BLOG </a>
+                <a href="#contacts" id="contacts-link"> CONTATTI </a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!--Sezione home con titolo e descrizione e immagini a scorrimento-->
+        <section id="home">
+            <div class="text-card-home">
+                <div class="text-title-home">
+                    <h1>Benvenuto<br>
+                        nel mio sito
+                    </h1>
+                </div>
+                <div class="text-body-home">
+                    <p>Consulenze nutrizionali personalizzate per aiutarti a<br>
+                        costruire un rapporto consapevole con l'alimentazione.
+                    </p>
+                    <div class="home-buttons">
+                        <a href="#contacts" class="btn-home">Prenota una consulenza</a>
+                        <a href="login.html" class="btn-login">Area riservata</a>
+                    </div>
+                </div>
+            </div>
+
+            <!--Creazione galleria animata delle immagini nella home-->
+            <!--aria-label permette di descrivere un contenitore leggibile da uno screen reader e tecnologie assistive-->
+            <div class="home-image" aria-label="Galleria immagini">
+                <div class="home-image-track">
+                    <img src="/src/assets/nutri.jpg" alt="Immagine di Giuseppe Palmisano">
+                    <img src="/src/assets/carousel2.jpg" alt="" aria-hidden="true">
+                    <img src="/src/assets/carousel3.jpg" alt="" aria-hidden="true">
+                </div>
+            </div>
+
+            <section class="nutrition-marquee" aria-label="Nutrizione e benessere">
+                <div class="marquee-track">
+
+                    <div class="marquee-content">
+                        <span>Nutrizione personalizzata</span>
+                        <span class="marquee-star">✦</span>
+
+                        <span>Il benessere parte da te</span>
+                        <span class="marquee-star">✦</span>
+
+                        <span>Prevenzione e salute</span>
+                        <span class="marquee-star">✦</span>
+
+                        <span>Nutri il tuo equilibrio</span>
+                        <span class="marquee-star">✦</span>
+
+                        <span>Educazione alimentare</span>
+                        <span class="marquee-star">✦</span>
+
+                        <span>La salute è un percorso</span>
+                        <span class="marquee-star">✦</span>
+                    </div>
+
+                </div>
+            </section>
+        </section>
+
+        <section id="about">
+            <div class="about-card">
+                <p><span class="underlined-section hover-effect">CHI SONO</span></p>
+                <h2>Il mio <span class="underlined-title">approccio</span> alla nutrizione</h2>
+                <p>Mi chiamo Palmisano e sono un nutrizionista specializzato nell'aiutare le persone a raggiungere i
+                    loro obiettivi di salute e benessere attraverso un'alimentazione equilibrata e uno stile di vita
+                    sano.<br>
+                    <br>
+                    Con anni di esperienza nel campo della nutrizione, offro consulenze personalizzate per supportarti
+                    nel tuo percorso verso una vita più sana.
+                </p>
+            </div>
+
+            <div class="about-carousel" aria-label="Galleria: 1 di 4">
+                <div class="about-carousel-viewport">
+                    <div class="about-carousel-track">
+                        <div class="about-slide" role="group" aria-label="Card 1 di 4"></div>
+                        <div class="about-slide" role="group" aria-label="Card 2 di 4" aria-hidden="true"></div>
+                        <div class="about-slide" role="group" aria-label="Card 3 di 4" aria-hidden="true"></div>
+                        <div class="about-slide" role="group" aria-label="Card 4 di 4" aria-hidden="true"></div>
+                    </div>
+                </div>
+                
+                <div class="about-carousel-controls">
+                    <button class="about-carousel-button" type="button" data-direction="-1" aria-label="Card precedente"
+                        disabled>&larr;</button>
+                    <button class="about-carousel-button" type="button" data-direction="1"
+                        aria-label="Card successiva">&rarr;</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-services" id="services">
+            <p><span class="underlined-section hover-effect">SERVIZI</span></p>
+            <h2>Di cosa mi occupo</h2>
+            <div class="container-card">
+                <div class="service-card-track">
+                    <div class="card-service">
+                        <h3>Consulenza nutrizionale</h3>
+                        <p>Un percorso personalizzato basato sulle tue esigenze e sui tuoi obiettivi.</p>
+                    </div>
+                    <div class="card-service">
+                        <h3>Piano alimentare</h3>
+                        <p>Un piano costruito sulle tue abitudini, preferenze e necessità.</p>
+                    </div>
+                    <div class="card-service">
+                        <h3>Educazione alimentare</h3>
+                        <p>Impara a conoscere l'alimentazione e a fare scelte più consapevoli.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="blog">
+            <p><span class="underlined-section hover-effect">BLOG</span></p>
+            <h2>Consigli per il tuo benessere</h2>
+            <p>Approfondimenti, consigli e ricette per aiutarti a vivere l'alimentazione in modo più consapevole.</p>
+        <div class="blog-container">
+            <article class="blog-card">
+
+                <div class="blog-card-image"></div>
+
+                <div class="blog-card-content">
+
+                    <div class="blog-card-info">
+                        <span class="blog-category">ALIMENTAZIONE</span>
+                        <span class="blog-reading">5 min di lettura</span>
+                    </div>
+
+                    <h3>Come costruire un'alimentazione equilibrata</h3>
+                    <p>Alcuni semplici principi per organizzare la propria alimentazione in modo equilibrato e
+                        sostenibile.
+                    </p>
+                    <a class="blog-card-link" href="blog.html">
+                        <span>Leggi l'articolo</span>
+                        <span class="blog-arrow">↗</span>
+                    </a>
+                </div>
+            </article>
+
+            <article class="blog-card">
+
+                <div class="blog-card-image"></div>
+
+                <div class="blog-card-content">
+
+                    <div class="blog-card-info">
+                        <span class="blog-category">RICETTE</span>
+                        <span class="blog-reading">5 min di lettura</span>
+                    </div>
+
+                    <h3>Idee per una colazione sana</h3>
+                    <p>Idee semplici e gustose per iniziare la giornata con una colazione equilibrata.</p>
+                    <a class="blog-card-link" href="blog.html">
+                        <span>Leggi l'articolo</span>
+                        <span class="blog-arrow">↗</span>
+                    </a>        
+                </div>
+            </article>
+
+            <article class="blog-card">
+
+                <div class="blog-card-image"></div>
+
+                <div class="blog-card-content">
+
+                    <div class="blog-card-info">
+                        <span class="blog-category">BENESSERE</span>
+                        <span class="blog-reading">5 min di lettura</span>
+                    </div>
+
+                    <h3>Perché è importante ascoltare il proprio corpo</h3>
+                    <p> Imparare a riconoscere fame, sazietà e bisogni del proprio corpo.</p>
+                    <a class="blog-card-link" href="blog.html">
+                        <span>Leggi l'articolo</span>
+                        <span class="blog-arrow">↗</span>
+                        </a>
+                </div>
+            </article>
+            </div>
+            
+        </section>
+
+        <section id="contacts">
+
+            <div class="contact-card">
+                <p><span class="underlined-section hover-effect">CONTATTI</span></p>
+                <h2>Inizia il tuo <span class="colour-word"> percorso</span></h2>
+                <p>Hai bisogno di maggiori informazioni o vuoi prenotare una consulenza?<br>
+                    Lasciami i tuoi dati e ti ricontatterò.</p>
+                <h3>Studio</h3>
+                Indirizzo dello studio
+                <h3>Seguimi su</h3>
+                Instagram<br>
+                Facebook<br>
+                LinkedIn<br>
+            </div>
+
+            <form class="contact-form" action="submit_form.php" method="post">
+                <h3>Richiedi una consulenza</h3>
+                <div class="contact-input">
+                    <label for="nome">Nome</label><br>
+                    <input type="text" id="nome" name="nome" placeholder="Inserisci il tuo nome"><br>
+
+                    <label for="email">Email</label><br>
+                    <input type="email" id="email" name="email" placeholder="Inserisci l'email"><br>
+
+                    <label for="messaggio">Messaggio</label><br>
+                    <textarea id="messaggio" name="messaggio"
+                        placeholder="Scrivi una richiesta da inoltrarci"></textarea><br>
+                </div>
+
+                <button class="contact-button"> Richiedi di essere ricontattato </button>
+            </form>
+
+
+        </section>
+    </main>
+</body>
+
+</html>

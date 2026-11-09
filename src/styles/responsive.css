@@ -1,0 +1,125 @@
+@media (max-width: 768px) {
+
+    .nav-bar{
+        display: none;
+    }
+
+    #home {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto auto auto;
+        text-align: center;
+        padding: 40px 20px;
+        gap: 24px;
+    }
+
+    .text-card-home {
+        width: 100%;
+        margin: 0;
+    }
+
+    .home-image {
+        width: min(80vw, 320px);
+        aspect-ratio: 1 / 1;
+        justify-self: center;
+    }
+
+    .text-title-home p,
+    .text-body-home {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .home-buttons{
+        justify-content: center;
+    
+    }
+
+
+    .nutrition-marquee {
+        padding: 16px 0;
+    }
+
+    .marquee-content {
+        gap: 20px;
+        padding-right: 20px;
+    }
+
+    .marquee-content span {
+        font-size: 15px;
+    }
+
+    .marquee-content .marquee-star {
+        font-size: 18px;
+    }
+
+
+    .blog-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .card-blog {
+        text-align: center;
+    }
+
+    #about {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .about-card {
+        width: 100%;
+        padding: 20px 0;
+    }
+
+    .about-carousel {
+        width: 100%;
+    }
+
+    .about-slide {
+        min-height: 280px;
+    }
+
+    .card-service {
+        flex-basis: min(80vw, 320px);
+    }
+
+
+    #contacts {
+        flex-direction: column;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .service-card-track {
+        flex-wrap: wrap;
+        transform: none;
+        will-change: auto;
+    }
+
+    .card-service[aria-hidden="true"] {
+        display: none;
+    }
+
+    .animazione-home .home-image,
+    .animazione-home .text-card-home {
+        animation: none;
+    }
+
+    .home-image-track {
+        transition: none;
+    }
+
+    .home-image,
+    .text-card-home {
+        will-change: auto;
+    }
+
+    /* SOLO SMARTPHONE CON MOVIMENTO RIDOTTO */
+    @media (max-width: 768px){
+        .card-service {
+            flex-basis: 100%;
+        }
+    }
+}
