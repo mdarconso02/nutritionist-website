@@ -1,12 +1,22 @@
-@media (max-width: 768px) {
+@media (max-width: 1110px) {
 
-    .nav-bar{
+    .nav-bar {
         display: none;
+
     }
+
+    .mobile-navbar {
+        display: block;
+    }
+
 
     #home {
         grid-template-columns: minmax(0, 1fr);
         grid-template-rows: auto auto auto;
+
+        justify-items: center;
+        align-content: start;
+
         text-align: center;
         padding: 40px 20px;
         gap: 24px;
@@ -14,7 +24,9 @@
 
     .text-card-home {
         width: 100%;
+        max-width: 600px;
         margin: 0;
+        align-items: center;
     }
 
     .home-image {
@@ -29,9 +41,9 @@
         margin-right: 0;
     }
 
-    .home-buttons{
+    .home-buttons {
         justify-content: center;
-    
+
     }
 
 
@@ -53,12 +65,17 @@
     }
 
 
+    /* BLOG RESPONSIVE */
     .blog-container {
         flex-direction: column;
-        text-align: center;
+        align-items: center;
+        gap: 24px;
+        width: 100%;
     }
 
     .card-blog {
+        width: 100%;
+        max-width: 700px;
         text-align: center;
     }
 
@@ -87,6 +104,13 @@
 
     #contacts {
         flex-direction: column;
+        align-items: center;
+        gap: 24px;
+    }
+
+    #contacts>* {
+        width: 100%;
+        max-width: 700px;
     }
 }
 
@@ -117,7 +141,7 @@
     }
 
     /* SOLO SMARTPHONE CON MOVIMENTO RIDOTTO */
-    @media (max-width: 768px){
+    @media (max-width: 768px) {
         .card-service {
             flex-basis: 100%;
         }

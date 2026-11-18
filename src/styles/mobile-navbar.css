@@ -1,0 +1,38 @@
+.mobile-navbar {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+    background-color: #292626;
+    padding: 15px 20px;
+}
+
+.mobile-navbar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mobile-menu-button {
+    background: none;
+    border: none;
+    color: #E88A4F;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.mobile-navbar-links {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 25px 0;
+}
+
+.mobile-navbar-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
